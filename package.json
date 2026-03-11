@@ -1,0 +1,34 @@
+{
+  "name": "agente-de-tour",
+  "version": "1.0.0",
+  "description": "Crete server with express js",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "npm install express"
+  },
+  "repository": {
+    "type": "git",
+    "url": "EXPRESS TEST"
+  },
+  "keywords": [
+    "EXPRESS"
+  ],
+  "author": "Cristian",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@neondatabase/serverless": "^1.0.2",
+    "@ngrok/ngrok": "^1.7.0",
+    "cron": "^4.4.0",
+    "express": "^5.2.1",
+    "groq-sdk": "^0.37.0",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.67.0",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.4",
+    "prisma": "^6.19.2"
+  }
+}
